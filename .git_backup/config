@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/proy3189/Resume_Search_And_Matching_System.git
+	fetch = +refs/heads/*:refs/remotes/origin/*

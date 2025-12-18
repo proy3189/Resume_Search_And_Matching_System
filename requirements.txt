@@ -1,0 +1,8 @@
+langgraph
+langchain_community
+langchain_groq
+python-dotenv
+pypdf
+pymupdf
+sentence-transformers
+chromadb
